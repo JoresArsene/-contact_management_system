@@ -1,0 +1,97 @@
+body {
+    margin: 0;
+    padding: 30px;
+    max-width: 100%;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background: -webkit-radial-gradient(ghostwhite, rgb(9, 155, 155) );
+}
+
+div {
+    display: block;
+    justify-items: center;
+}
+
+h1 {
+    text-align: center;
+    color: #222d2e;
+}
+
+h2 {
+    color: rgb(19, 20, 20);
+}
+
+h3 {
+    color: rgb(80, 160, 160);
+}
+
+form {
+    background-color: rgb(248, 253, 255);
+    padding: 2%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 40%;
+    border-style: none;
+    border-radius: 10px;
+    box-sizing: border-box;
+    box-shadow:  5px 5px 5px whitesmoke;
+}
+
+input {
+    padding: 2%;
+    width: 100%;
+    border-radius: 10px;
+    color: rgb(18, 19, 19);
+    text-shadow: 5px 10px 10px beige #c5bcbc;
+    background-color: #ffffff;
+
+    &:hover {
+        background-color: whitesmoke;
+        transition: 1s ease;
+    }
+}
+
+::placeholder {
+    color: inset 10px rgb(10, 10, 10);
+    background-color: ghostwhite;
+    font-variant: normal;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+button {
+    padding: 2%;
+    width: 20%;
+    cursor: pointer;
+    border-radius: 50px;
+    color: rgb(39, 34, 34);
+    background-color: rgb(112, 174, 182);
+    text-shadow: 1px 1px 1px whitesmoke;
+}
+
+button:hover {
+    color: whitesmoke;
+    background-color: rgb(79, 150, 190);
+    text-shadow: 1px 1px #f3f3f3;
+    transition: 1s ease-in;
+}
+
+p {
+    color: rgb(2, 29, 20);
+}
+
+a {
+    color: whitesmoke;
+    text-decoration: none;
+
+    &:hover {
+        color: aquamarine;
+        transition: 1s ease;
+    }
+}
+
+.logout {
+    padding: 1%;
+    width: 7%;
+}
